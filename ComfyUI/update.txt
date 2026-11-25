@@ -1,0 +1,2 @@
+windows
+python -m pip install --upgrade --force-reinstall comfy-cli
