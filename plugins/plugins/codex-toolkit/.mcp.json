@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "desktop-commander": {
+      "command": "npx",
+      "args": ["-y", "@wonderwhy-er/desktop-commander@latest"]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest"]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "threejs-devtools": {
+      "command": "npx",
+      "args": ["-y", "threejs-devtools-mcp"]
+    },
+    "affinity": {
+      "command": "npx",
+      "args": ["-y", "affinity-mcp-proxy"]
+    },
+    "comfy-mcp": {
+      "command": "uvx",
+      "args": ["comfy-mcp"]
+    },
+    "blender": {
+      "command": "uvx",
+      "args": ["--from", "git+https://projects.blender.org/lab/blender_mcp.git#subdirectory=mcp", "blender-mcp"]
+    }
+  }
+}

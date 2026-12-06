@@ -1,0 +1,11 @@
+{
+  "name": "codex-toolkit",
+  "version": "1.0.0",
+  "description": "Skills for software engineering, design, data analysis, documents and creative tools, with seven local MCP integrations.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Codex Toolkit",
+    "shortDescription": "Engineering, design, data and creative skills with local MCP tools"
+  }
+}
